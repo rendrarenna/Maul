@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>How Handsome Mauludi Zahran Is</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#7dd3fc; --muted:#93c5fd;
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial; margin:0; background:linear-gradient(180deg,var(--bg),#071126 80%); color:#e6eef8; -webkit-font-smoothing:antialiased}
+    .container{max-width:900px;margin:40px auto;padding:24px}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{width:110px;height:110px;border-radius:18px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,0.6);flex-shrink:0}
+    .avatar svg{width:78px;height:78px;opacity:0.95}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:14px;padding:18px;margin-top:18px;box-shadow:0 6px 18px rgba(2,6,23,0.6);}
+
+    .traits{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .trait{background:var(--glass);padding:10px 12px;border-radius:10px;font-weight:600;color:#dbeafe}
+
+    .meter{height:18px;background:rgba(255,255,255,0.06);border-radius:12px;overflow:hidden}
+    .meter > i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),#60a5fa);border-radius:12px;transition:width 1200ms cubic-bezier(.2,.9,.25,1)}
+    .meter-labels{display:flex;justify-content:space-between;font-size:13px;margin-top:8px;color:var(--muted)}
+
+    .testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+    .testi{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
+    .testi small{display:block;color:var(--muted);margin-top:8px}
+
+    .controls{display:flex;gap:8px;margin-top:14px}
+    button{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:8px;color:var(--muted);cursor:pointer}
+    button.primary{background:linear-gradient(90deg,var(--accent),#60a5fa);border:0;color:#01203a}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    @media (max-width:520px){header{flex-direction:column;align-items:flex-start}.avatar{width:92px;height:92px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar" aria-hidden="true">
+        <div class="avatar">
+  <img src="maul.jpg" alt="Photo of Mauludi Zahran" style="width:100%;height:100%;object-fit:cover;border-radius:18px;" />
+</div>
+        <!-- simple avatar icon -->
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg>
+          <circle cx="12" cy="8" r="3.2" fill="white" opacity="0.95" />
+          <path d="M4 20c0-3.6 3.6-6 8-6s8 2.4 8 6" stroke="white" stroke-opacity="0.9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div>
+        <h1>The Handsomeness of <span style="color:var(--accent)">Mauludi Zahran</span></h1>
+        <p class="lead">A small page to explain why Mauludi Zahran is so <strong>handsome</strong> — in looks, attitude, and aura.</p>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="why">
+      <h2 id="why">Why is he handsome?</h2>
+      <p>Being handsome is not just about the face — it's a combination of many elements that make someone look attractive and pleasant to see.</p>
+
+      <div class="traits" aria-hidden="false">
+        <div class="trait">Proportional face</div>
+        <div class="trait">Warm smile</div>
+        <div class="trait">Confident gaze</div>
+        <div class="trait">Neat fashion style</div>
+        <div class="trait">Polite & kind attitude</div>
+      </div>
+
+      <div style="margin-top:14px">
+        <label style="font-weight:700">Handsome Meter</label>
+        <div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <i id="meterFill"></i>
+        </div>
+        <div class="meter-labels">
+          <span id="meterScore">0%</span>
+          <span id="meterTag">— start rating —</span>
+        </div>
+
+        <div class="controls">
+          <button onclick="setMeter(78)">Cool Standard</button>
+          <button onclick="setMeter(92)" class="primary">Legend Level</button>
+          <button onclick="setMeter(100)">God-tier (exaggerated)</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Key Components</h2>
+      <ul>
+        <li><strong>Expression:</strong> A genuine smile makes everything warmer.</li>
+        <li><strong>Body language:</strong> Relaxed but full of confidence.</li>
+        <li><strong>Self-care:</strong> Looking neat always enhances the handsome impression.</li>
+      </ul>
+
+      <div class="testimonials" aria-live="polite">
+        <div class="testi">
+          "He is always polite and makes people comfortable."<small>— Close friend</small>
+        </div>
+        <div class="testi">
+          "His style is simple yet classy."<small>— Schoolmate</small>
+        </div>
+        <div class="testi">
+          "When he smiles, the day feels brighter."<small>— Secret admirer</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Final Note</h2>
+      <p>In short: <em>handsome</em> is relative — but when many of the above elements come together, Mauludi Zahran deserves the compliment. Remember, confidence + kindness = a strong magnet.</p>
+    </section>
+
+    <footer>
+      <small>This page was made with admiration. Feel free to edit and adjust!</small>
+    </footer>
+  </div>
+
+  <script>
+    const meterFill = document.getElementById('meterFill');
+    const meterScore = document.getElementById('meterScore');
+    const meterTag = document.getElementById('meterTag');
+
+    function setMeter(value){
+      const clamped = Math.max(0, Math.min(100, value));
+      meterFill.style.width = clamped + '%';
+      meterFill.parentElement.setAttribute('aria-valuenow', clamped);
+      meterScore.textContent = clamped + '%';
+      if(clamped >= 100) meterTag.textContent = 'Unmatched — legend!';
+      else if(clamped >= 90) meterTag.textContent = 'Legend Level';
+      else if(clamped >= 75) meterTag.textContent = 'Cool Standard';
+      else meterTag.textContent = 'Still charming';
+    }
+
+    // start with a friendly default
+    setMeter(88);
+  </script>
+</body>
+</html>
